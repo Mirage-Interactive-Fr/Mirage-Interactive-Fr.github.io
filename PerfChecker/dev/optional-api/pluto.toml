@@ -1,9 +1,9 @@
 channel = "source"
-core_version = "1.1.1"
+core_version = "1.1.2"
 documented_modules = ["PerfCheckerPluto"]
 documenter = "1.19.0"
-julia = "1.13.1"
-manifest_sha256 = "b2d92449b0a2b1bb0a62020d9443f2b0d0ee197d60b87ab02dc44142f1a272bb"
+julia = "1.13.4"
+manifest_sha256 = "ce830a99397d2b551741b27282beff5a93bd839c3042d2ffa3e5da02a605ba2d"
 owner = "PerfCheckerPluto"
 owner_uuid = "862b4710-55ee-4fb5-a69c-50e17f92c1f9"
 owner_version = "1.0.1"
@@ -11,8 +11,8 @@ pretty_tables = "absent"
 project_sha256 = "6c068466cf8579c65c46d8a48039819d5fb2f5cc652d552e082065e69cf0b1a1"
 renderer = "0.3.5"
 schema = "perfchecker-optional-doc-export/1"
-source_revision = "092caf40ff7fbc224423e79e0481e01b26c9e7e8"
-source_tree = "c2bcd242b44b6a1898a9989e925347d0485665c9"
+source_revision = "93d7ceff7e1e02be5f31f8865882072a7a84cfd3"
+source_tree = "e1c335e1efbe24babca2024941b3271d0e708c57"
 
 [[bindings]]
 binding = "PerfChecker.launch_pluto_dashboard"
@@ -83,7 +83,7 @@ path = "website/optional-api/pluto/Project.toml"
 sha256 = "bc14fa4bfe0791842e1ec7138371fd4aef942b89a74b37ffa6df6b2aaf67d582"
 [[inputs]]
 path = "website/compat.jl"
-sha256 = "e5436bc05eb954117786fb7abdfb826ddfeba4c37fcfd68a6038ab2acdcbd0b8"
+sha256 = "6d6f2166b013548459979b854df1116c7f73a6bf1072764bf68e329df5e17e2a"
 [[inputs]]
 path = "website/package.json"
 sha256 = "2eee8d65709eb6296d36322b8645047bde3fe50032446cf0c35cabcedf9acfa5"
@@ -145,10 +145,10 @@ source_sha256 = "616242b21741b5c6b14ab242dced47d933c697744c017d897551c03195d706b
 
 [[outputs]]
 path = ".documenter/pluto/public-api.md"
-sha256 = "2c92837288565f491928b734c34a5fe052f5c3f6286ec728497578fbc92afb15"
+sha256 = "ad5588f62a2ff1c6474b1ab7d94f1ea81a9c19477624187de6718eab6a0c9ae6"
 [[outputs]]
 path = ".documenter/pluto/full-api.md"
-sha256 = "f2ef843e30aaadd2e1acf91ff4bf3e835a1a3a3daae8faffa9fd5486769881ac"
+sha256 = "97fe4a37cd79494c4cd15d931aaa80a15344b95257dbe333a2f22e674f869692"
 [[outputs]]
 path = ".documenter/public/objects.inv"
-sha256 = "95f3a95f9906f97ccc4a83c0bd16b62fb75218878fed5fa5f664b5cfaf2b613b"
+sha256 = "7c37740bd83422ca2abba109968667000ad0a0a1234ff43cde962088e9f08edb"

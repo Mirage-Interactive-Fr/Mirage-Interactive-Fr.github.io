@@ -1,72 +1,72 @@
 <!doctype html>
-<html class="bonito-fragment"><head><script src="../../plot-assets/bonito/js/Bonito.bundled5040008371911548254.js" type="module"></script><meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta charset="UTF-8" /><title>Bonito App</title><style>.style_2 {
-  font-family: sans-serif;
-  gap: 1rem;
-  padding: 0.8rem;
+<html class="bonito-fragment"><head><script src="../../plot-assets/bonito/js/Bonito.bundled18292985539897097442.js" type="module"></script><meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta charset="UTF-8" /><title>Bonito App</title><style>.bs-7f9adc6e54b62872 {
   display: flex;
+  gap: 1rem;
   flex-wrap: wrap;
+  padding: 0.8rem;
+  font-family: sans-serif;
 }
-.style_3 {
+.bs-67e48ba87599873a {
+  width: 1100px;
   height: 620px;
   transform-origin: top left;
-  width: 1100px;
 }
-.style_4 {
-  height: 620px;
+.bs-d9943c4e830b0ad8 {
   width: 100%;
+  height: 620px;
   overflow: hidden;
   background: #f7f9fc;
 }
 </style><style>.wglmakie-spinner {
-  animation: wglmakie-spin 1.0s linear infinite;
   position: absolute;
-  left: 50%;
-  z-index: 1000;
-  border-radius: 50%;
-  width: 40px;
-  border: 4px solid rgba(0, 0, 0, 0.1);
-  transform: translate(-50%, -50%);
-  border-top: 4px solid currentColor;
-  height: 40px;
-  pointer-events: none;
   top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 40px;
+  height: 40px;
+  border: 4px solid rgba(0, 0, 0, 0.1);
+  border-top: 4px solid currentColor;
+  border-radius: 50%;
+  animation: wglmakie-spin 1.0s linear infinite;
+  z-index: 1000;
+  pointer-events: none;
 }
 @keyframes wglmakie-spin {
-  100% {
-    transform: translate(-50%, -50%) rotate(360deg);
-  }
   0% {
     transform: translate(-50%, -50%) rotate(0deg);
+  }
+  100% {
+    transform: translate(-50%, -50%) rotate(360deg);
   }
 }
 </style><style>@media (prefers-color-scheme: light) {
   :root {
-    --bonito-widget-hover-bg: #f3f4f6;
     color-scheme: light;
-    --bonito-widget-muted-bg: #f3f4f6;
     accent-color: #3182bb;
-    --bonito-widget-accent: #3182bb;
-    --bonito-widget-fg: #1a1a1a;
     --bonito-widget-bg: #ffffff;
+    --bonito-widget-fg: #1a1a1a;
     --bonito-widget-border: #9ca3af;
+    --bonito-widget-hover-bg: #f3f4f6;
+    --bonito-widget-muted-bg: #f3f4f6;
+    --bonito-widget-accent: #3182bb;
   }
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --bonito-widget-hover-bg: #3a3a40;
     color-scheme: dark;
-    --bonito-widget-muted-bg: #36363c;
     accent-color: #6ea8e0;
-    --bonito-widget-accent: #6ea8e0;
-    --bonito-widget-fg: #e8e8ea;
     --bonito-widget-bg: #2a2a2e;
+    --bonito-widget-fg: #e8e8ea;
     --bonito-widget-border: #52525b;
+    --bonito-widget-hover-bg: #3a3a40;
+    --bonito-widget-muted-bg: #36363c;
+    --bonito-widget-accent: #6ea8e0;
   }
 }
 html .noUi-target {
-  box-shadow: none;
   background: var(--bonito-widget-muted-bg, #fafafa);
   border-color: var(--bonito-widget-border, #d3d3d3);
+  box-shadow: none;
 }
 html .noUi-connects {
   background: var(--bonito-widget-muted-bg, #fafafa);
@@ -75,9 +75,9 @@ html .noUi-connect {
   background: var(--bonito-widget-accent, #3182bb);
 }
 html .noUi-handle {
-  box-shadow: none;
   background: var(--bonito-widget-bg, #fff);
   border-color: var(--bonito-widget-border, #d3d3d3);
+  box-shadow: none;
 }
 html .noUi-handle::before {
   background: var(--bonito-widget-border, #d3d3d3);
@@ -87,8 +87,8 @@ html .noUi-handle::after {
 }
 html .noUi-tooltip {
   background: var(--bonito-widget-bg, #fff);
-  border-color: var(--bonito-widget-border, #d3d3d3);
   color: var(--bonito-widget-fg, #000);
+  border-color: var(--bonito-widget-border, #d3d3d3);
 }
 html .noUi-marker {
   background: var(--bonito-widget-border, #ccc);
@@ -96,8 +96,8 @@ html .noUi-marker {
 html .noUi-value {
   color: var(--bonito-widget-fg, inherit);
 }
-</style><script src="../../plot-assets/bonito/js/WGLMakie.bundled1870091951256107923.js" type="module"></script><link rel="stylesheet" type="text/css" href="../../plot-assets/bonito/css/popup15566812377123610001.css" /></head><body><script type="module">Bonito.init_session("349f4442-8228-49ee-849f-5a01a0f32abb", Bonito.fetch_binary('../../plot-assets/bonito/bin/0b78dc10c0ac6f27551c56f215ef4af4ea729e68-4173289617666445529.bin'), "root", false);
-</script><div data-jscall-id="root" id="349f4442-8228-49ee-849f-5a01a0f32abb"><div data-jscall-id="3"><div data-jscall-id="4" id="point-controls" class=" style_2" style=""><label data-jscall-id="5">Recorded point <input data-jscall-id="1" step="1" type="number" id="point-index" min="1" max="6" aria-label="Recorded point index" value="1" style="width:7rem" /> of 6</label><output data-jscall-id="2" aria-live="polite" id="point-readout">Point 1: 0.19.0 → 0.19.1 · change: -16.294642857142858&#37; · diagnostic</output></div><div data-jscall-id="6" id="offline-viewport" class=" style_4" role="img" aria-label="DataStructures · SortedMultiDict_build_benchmark · julia.wall.time · Collector: unspecified · Tags: " style=""><div data-jscall-id="7" id="offline-figure" class=" style_3" style=""><div data-jscall-id="8" style="width: 100%; height: 100%; position: relative;"><canvas data-jscall-id="9" height="620px" data-lm-suppress-shortcuts="true" width="1100px" data-jp-suppress-context-menu tabindex="0" style="display: block"></canvas><div data-jscall-id="10" class="wglmakie-spinner"></div></div></div></div><span><div data-jscall-id="11" class="popup"></div></span></div></div><script>// Viewport controls for the actual exported WGLMakie figure.
+</style><script src="../../plot-assets/bonito/js/WGLMakie.bundled1870091951256107923.js" type="module"></script><link rel="stylesheet" type="text/css" href="../../plot-assets/bonito/css/popup15566812377123610001.css" /></head><body><script type="module">Bonito.init_session("3a25a93c-9cc3-4121-b45e-ac9aa27ab671", Bonito.fetch_binary('../../plot-assets/bonito/bin/e9a9e7d7864d20457578fa9a4c059cc482fa06cd-8139451519844805981.bin'), "root", false);
+</script><div data-jscall-id="root" id="3a25a93c-9cc3-4121-b45e-ac9aa27ab671"><div data-jscall-id="3"><div data-jscall-id="4" id="point-controls" class=" bs-7f9adc6e54b62872" style=""><label data-jscall-id="5">Recorded point <input data-jscall-id="1" step="1" type="number" id="point-index" min="1" max="6" aria-label="Recorded point index" value="1" style="width:7rem" /> of 6</label><output data-jscall-id="2" aria-live="polite" id="point-readout">Point 1: 0.19.0 → 0.19.1 · change: -16.294642857142858&#37; · diagnostic</output></div><div data-jscall-id="6" id="offline-viewport" class=" bs-d9943c4e830b0ad8" role="img" aria-label="DataStructures · SortedMultiDict_build_benchmark · julia.wall.time · Collector: unspecified · Tags: " style=""><div data-jscall-id="7" id="offline-figure" class=" bs-67e48ba87599873a" style=""><div data-jscall-id="8" style="width: 100%; height: 100%; position: relative;"><canvas data-jscall-id="9" height="620px" data-lm-suppress-shortcuts="true" width="1100px" data-jp-suppress-context-menu tabindex="0" style="display: block"></canvas><div data-jscall-id="10" class="wglmakie-spinner"></div></div></div></div><span><div data-jscall-id="11" class="popup"></div></span></div></div><script>// Viewport controls for the actual exported WGLMakie figure.
 (() => {
   const model = {"data":[{"absolute_delta":-3650.0,"baseline_median":22400.0,"baseline_samples":30,"baseline_value":22400.0,"baseline_version":"0.19.0","candidate_median":18750.0,"candidate_samples":30,"candidate_value":18750.0,"candidate_version":"0.19.1","comparison_key":"containers/SortedMultiDict/build/512/seed42/v1::julia.wall.time/benchmarktools-v1/fresh-state-evals1-v1","feature":"SortedMultiDict_build_benchmark","measurement_definition":"julia.wall.time/benchmarktools-v1/fresh-state-evals1-v1","metric":"julia.wall.time","package":"DataStructures","reason":"no CI policy configured for this metric","relation":"adjacent-release","relative_delta":-0.16294642857142858,"relative_limit":null,"sample_statistic":"median","sample_statistic_definition":"exact/v1","series_id":"e03d193459ba27e2","status":"diagnostic","unit":"ns","workload":"SortedMultiDict_build"},{"absolute_delta":4050.0,"baseline_median":18750.0,"baseline_samples":30,"baseline_value":18750.0,"baseline_version":"0.19.1","candidate_median":22800.0,"candidate_samples":30,"candidate_value":22800.0,"candidate_version":"0.19.2","comparison_key":"containers/SortedMultiDict/build/512/seed42/v1::julia.wall.time/benchmarktools-v1/fresh-state-evals1-v1","feature":"SortedMultiDict_build_benchmark","measurement_definition":"julia.wall.time/benchmarktools-v1/fresh-state-evals1-v1","metric":"julia.wall.time","package":"DataStructures","reason":"no CI policy configured for this metric","relation":"adjacent-release","relative_delta":0.216,"relative_limit":null,"sample_statistic":"median","sample_statistic_definition":"exact/v1","series_id":"e03d193459ba27e2","status":"diagnostic","unit":"ns","workload":"SortedMultiDict_build"},{"absolute_delta":20600.0,"baseline_median":22800.0,"baseline_samples":30,"baseline_value":22800.0,"baseline_version":"0.19.2","candidate_median":43400.0,"candidate_samples":30,"candidate_value":43400.0,"candidate_version":"0.19.3","comparison_key":"containers/SortedMultiDict/build/512/seed42/v1::julia.wall.time/benchmarktools-v1/fresh-state-evals1-v1","feature":"SortedMultiDict_build_benchmark","measurement_definition":"julia.wall.time/benchmarktools-v1/fresh-state-evals1-v1","metric":"julia.wall.time","package":"DataStructures","reason":"no CI policy configured for this metric","relation":"adjacent-release","relative_delta":0.9035087719298246,"relative_limit":null,"sample_statistic":"median","sample_statistic_definition":"exact/v1","series_id":"e03d193459ba27e2","status":"diagnostic","unit":"ns","workload":"SortedMultiDict_build"},{"absolute_delta":-21950.0,"baseline_median":43400.0,"baseline_samples":30,"baseline_value":43400.0,"baseline_version":"0.19.3","candidate_median":21450.0,"candidate_samples":30,"candidate_value":21450.0,"candidate_version":"0.19.4","comparison_key":"containers/SortedMultiDict/build/512/seed42/v1::julia.wall.time/benchmarktools-v1/fresh-state-evals1-v1","feature":"SortedMultiDict_build_benchmark","measurement_definition":"julia.wall.time/benchmarktools-v1/fresh-state-evals1-v1","metric":"julia.wall.time","package":"DataStructures","reason":"no CI policy configured for this metric","relation":"adjacent-release","relative_delta":-0.5057603686635944,"relative_limit":null,"sample_statistic":"median","sample_statistic_definition":"exact/v1","series_id":"e03d193459ba27e2","status":"diagnostic","unit":"ns","workload":"SortedMultiDict_build"},{"absolute_delta":1500.0,"baseline_median":21450.0,"baseline_samples":30,"baseline_value":21450.0,"baseline_version":"0.19.4","candidate_median":22950.0,"candidate_samples":30,"candidate_value":22950.0,"candidate_version":"0.19.5","comparison_key":"containers/SortedMultiDict/build/512/seed42/v1::julia.wall.time/benchmarktools-v1/fresh-state-evals1-v1","feature":"SortedMultiDict_build_benchmark","measurement_definition":"julia.wall.time/benchmarktools-v1/fresh-state-evals1-v1","metric":"julia.wall.time","package":"DataStructures","reason":"no CI policy configured for this metric","relation":"adjacent-release","relative_delta":0.06993006993006994,"relative_limit":null,"sample_statistic":"median","sample_statistic_definition":"exact/v1","series_id":"e03d193459ba27e2","status":"diagnostic","unit":"ns","workload":"SortedMultiDict_build"},{"absolute_delta":3800.0,"baseline_median":22950.0,"baseline_samples":30,"baseline_value":22950.0,"baseline_version":"0.19.5","candidate_median":26750.0,"candidate_samples":30,"candidate_value":26750.0,"candidate_version":"0.19.6","comparison_key":"containers/SortedMultiDict/build/512/seed42/v1::julia.wall.time/benchmarktools-v1/fresh-state-evals1-v1","feature":"SortedMultiDict_build_benchmark","measurement_definition":"julia.wall.time/benchmarktools-v1/fresh-state-evals1-v1","metric":"julia.wall.time","package":"DataStructures","reason":"no CI policy configured for this metric","relation":"adjacent-release","relative_delta":0.1655773420479303,"relative_limit":null,"sample_statistic":"median","sample_statistic_definition":"exact/v1","series_id":"e03d193459ba27e2","status":"diagnostic","unit":"ns","workload":"SortedMultiDict_build"}],"description":"Regression deltas","encoding":{"color":"status","x":"candidate_version","y":"relative_delta"},"id":"version-delta-305e9a055b8b7ab1","kind":"version_delta","options":{"feature":"SortedMultiDict_build_benchmark","metric":"julia.wall.time","package":"DataStructures","series_id":"e03d193459ba27e2","unit":"ns"},"schema_version":"perfchecker-plot/1","title":"DataStructures · SortedMultiDict_build_benchmark · julia.wall.time"};
   const width = 1100, height = 620;

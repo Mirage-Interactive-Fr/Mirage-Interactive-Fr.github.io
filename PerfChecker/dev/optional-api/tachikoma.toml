@@ -1,9 +1,9 @@
 channel = "source"
-core_version = "1.1.1"
+core_version = "1.1.2"
 documented_modules = ["PerfCheckerTachikoma"]
 documenter = "1.19.0"
-julia = "1.13.1"
-manifest_sha256 = "7042a8b9578d1e4149a727e99df76f42224ce49c4ddcb0cea33b5bba612051aa"
+julia = "1.13.4"
+manifest_sha256 = "03e27e4f52d1bcdd81c726f5564fa45988803a021645492378f55161cf7ee8d8"
 owner = "PerfCheckerTachikoma"
 owner_uuid = "62732417-0f79-4b0f-bcf8-4246188b2099"
 owner_version = "1.0.1"
@@ -11,8 +11,8 @@ pretty_tables = "absent"
 project_sha256 = "f814c4aa52704e22ea0ce383a82f27268de1931cd79c1e49066dce2701649ab7"
 renderer = "0.3.5"
 schema = "perfchecker-optional-doc-export/1"
-source_revision = "092caf40ff7fbc224423e79e0481e01b26c9e7e8"
-source_tree = "c2bcd242b44b6a1898a9989e925347d0485665c9"
+source_revision = "93d7ceff7e1e02be5f31f8865882072a7a84cfd3"
+source_tree = "e1c335e1efbe24babca2024941b3271d0e708c57"
 
 [[bindings]]
 binding = "PerfCheckerTachikoma.PerfCheckerTachikoma"
@@ -107,7 +107,7 @@ path = "website/optional-api/tachikoma/Project.toml"
 sha256 = "125a01d4136169db30900918458805a98f3ad3aa6b2ec6c301c6291e80601b1f"
 [[inputs]]
 path = "website/compat.jl"
-sha256 = "e5436bc05eb954117786fb7abdfb826ddfeba4c37fcfd68a6038ab2acdcbd0b8"
+sha256 = "6d6f2166b013548459979b854df1116c7f73a6bf1072764bf68e329df5e17e2a"
 [[inputs]]
 path = "website/package.json"
 sha256 = "2eee8d65709eb6296d36322b8645047bde3fe50032446cf0c35cabcedf9acfa5"
@@ -223,10 +223,10 @@ source_sha256 = "de263cf7cf16ae36252476fb804bf4280b955949a8888e881d5dd5e32d60835
 
 [[outputs]]
 path = ".documenter/tachikoma/public-api.md"
-sha256 = "78129afaa7150ad5f20a51875c2c7052fd2dc1d97ed313905d5acb15cab07f51"
+sha256 = "7b7d2535bcccebb0e54f5b1212bbc3c3db43778c489b7f9ad492d566d12a3c18"
 [[outputs]]
 path = ".documenter/tachikoma/full-api.md"
-sha256 = "e1084e0c99bfbe96b8af9d8b29926a7ca6dc4e96f0d433876242ea03487c5328"
+sha256 = "fd8734449e81679fd11d5ba3bc7ede58b29d6e743202cf4d4ac7a9d34d71647d"
 [[outputs]]
 path = ".documenter/public/objects.inv"
-sha256 = "82a39751350d5f850c8b6a94c5e466f685577647ea01d4c1fae61f9e1bc75cdf"
+sha256 = "68e31613828d1d46b8c991291f36275a2d0bdbe47de6ec14da8001454a640f82"

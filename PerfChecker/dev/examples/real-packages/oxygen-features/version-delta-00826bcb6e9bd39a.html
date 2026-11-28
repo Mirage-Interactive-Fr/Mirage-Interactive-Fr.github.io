@@ -1,72 +1,72 @@
 <!doctype html>
-<html class="bonito-fragment"><head><script src="../../plot-assets/bonito/js/Bonito.bundled5040008371911548254.js" type="module"></script><meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta charset="UTF-8" /><title>Bonito App</title><style>.style_2 {
-  font-family: sans-serif;
-  gap: 1rem;
-  padding: 0.8rem;
+<html class="bonito-fragment"><head><script src="../../plot-assets/bonito/js/Bonito.bundled18292985539897097442.js" type="module"></script><meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta charset="UTF-8" /><title>Bonito App</title><style>.bs-7f9adc6e54b62872 {
   display: flex;
+  gap: 1rem;
   flex-wrap: wrap;
+  padding: 0.8rem;
+  font-family: sans-serif;
 }
-.style_3 {
+.bs-67e48ba87599873a {
+  width: 1100px;
   height: 620px;
   transform-origin: top left;
-  width: 1100px;
 }
-.style_4 {
-  height: 620px;
+.bs-d9943c4e830b0ad8 {
   width: 100%;
+  height: 620px;
   overflow: hidden;
   background: #f7f9fc;
 }
 </style><style>.wglmakie-spinner {
-  animation: wglmakie-spin 1.0s linear infinite;
   position: absolute;
-  left: 50%;
-  z-index: 1000;
-  border-radius: 50%;
-  width: 40px;
-  border: 4px solid rgba(0, 0, 0, 0.1);
-  transform: translate(-50%, -50%);
-  border-top: 4px solid currentColor;
-  height: 40px;
-  pointer-events: none;
   top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 40px;
+  height: 40px;
+  border: 4px solid rgba(0, 0, 0, 0.1);
+  border-top: 4px solid currentColor;
+  border-radius: 50%;
+  animation: wglmakie-spin 1.0s linear infinite;
+  z-index: 1000;
+  pointer-events: none;
 }
 @keyframes wglmakie-spin {
-  100% {
-    transform: translate(-50%, -50%) rotate(360deg);
-  }
   0% {
     transform: translate(-50%, -50%) rotate(0deg);
+  }
+  100% {
+    transform: translate(-50%, -50%) rotate(360deg);
   }
 }
 </style><style>@media (prefers-color-scheme: light) {
   :root {
-    --bonito-widget-hover-bg: #f3f4f6;
     color-scheme: light;
-    --bonito-widget-muted-bg: #f3f4f6;
     accent-color: #3182bb;
-    --bonito-widget-accent: #3182bb;
-    --bonito-widget-fg: #1a1a1a;
     --bonito-widget-bg: #ffffff;
+    --bonito-widget-fg: #1a1a1a;
     --bonito-widget-border: #9ca3af;
+    --bonito-widget-hover-bg: #f3f4f6;
+    --bonito-widget-muted-bg: #f3f4f6;
+    --bonito-widget-accent: #3182bb;
   }
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --bonito-widget-hover-bg: #3a3a40;
     color-scheme: dark;
-    --bonito-widget-muted-bg: #36363c;
     accent-color: #6ea8e0;
-    --bonito-widget-accent: #6ea8e0;
-    --bonito-widget-fg: #e8e8ea;
     --bonito-widget-bg: #2a2a2e;
+    --bonito-widget-fg: #e8e8ea;
     --bonito-widget-border: #52525b;
+    --bonito-widget-hover-bg: #3a3a40;
+    --bonito-widget-muted-bg: #36363c;
+    --bonito-widget-accent: #6ea8e0;
   }
 }
 html .noUi-target {
-  box-shadow: none;
   background: var(--bonito-widget-muted-bg, #fafafa);
   border-color: var(--bonito-widget-border, #d3d3d3);
+  box-shadow: none;
 }
 html .noUi-connects {
   background: var(--bonito-widget-muted-bg, #fafafa);
@@ -75,9 +75,9 @@ html .noUi-connect {
   background: var(--bonito-widget-accent, #3182bb);
 }
 html .noUi-handle {
-  box-shadow: none;
   background: var(--bonito-widget-bg, #fff);
   border-color: var(--bonito-widget-border, #d3d3d3);
+  box-shadow: none;
 }
 html .noUi-handle::before {
   background: var(--bonito-widget-border, #d3d3d3);
@@ -87,8 +87,8 @@ html .noUi-handle::after {
 }
 html .noUi-tooltip {
   background: var(--bonito-widget-bg, #fff);
-  border-color: var(--bonito-widget-border, #d3d3d3);
   color: var(--bonito-widget-fg, #000);
+  border-color: var(--bonito-widget-border, #d3d3d3);
 }
 html .noUi-marker {
   background: var(--bonito-widget-border, #ccc);
@@ -96,8 +96,8 @@ html .noUi-marker {
 html .noUi-value {
   color: var(--bonito-widget-fg, inherit);
 }
-</style><script src="../../plot-assets/bonito/js/WGLMakie.bundled1870091951256107923.js" type="module"></script><link rel="stylesheet" type="text/css" href="../../plot-assets/bonito/css/popup15566812377123610001.css" /></head><body><script type="module">Bonito.init_session("0fac55d4-5eb9-4232-a45e-9f38822fe093", Bonito.fetch_binary('../../plot-assets/bonito/bin/ea669b7aa034036c13b3344f6f6e35e115ddd239-470963455078048897.bin'), "root", false);
-</script><div data-jscall-id="root" id="0fac55d4-5eb9-4232-a45e-9f38822fe093"><div data-jscall-id="3"><div data-jscall-id="4" id="point-controls" class=" style_2" style=""><label data-jscall-id="5">Recorded point <input data-jscall-id="1" step="1" type="number" id="point-index" min="1" max="13" aria-label="Recorded point index" value="1" style="width:7rem" /> of 13</label><output data-jscall-id="2" aria-live="polite" id="point-readout">Point 1: 1.0.0 → 1.1.0 · change: 108.16326530612245&#37; · diagnostic</output></div><div data-jscall-id="6" id="offline-viewport" class=" style_4" role="img" aria-label="Oxygen · html_benchmark · julia.alloc.bytes · Collector: unspecified · Tags: " style=""><div data-jscall-id="7" id="offline-figure" class=" style_3" style=""><div data-jscall-id="8" style="width: 100%; height: 100%; position: relative;"><canvas data-jscall-id="9" height="620px" data-lm-suppress-shortcuts="true" width="1100px" data-jp-suppress-context-menu tabindex="0" style="display: block"></canvas><div data-jscall-id="10" class="wglmakie-spinner"></div></div></div></div><span><div data-jscall-id="11" class="popup"></div></span></div></div><script>// Viewport controls for the actual exported WGLMakie figure.
+</style><script src="../../plot-assets/bonito/js/WGLMakie.bundled1870091951256107923.js" type="module"></script><link rel="stylesheet" type="text/css" href="../../plot-assets/bonito/css/popup15566812377123610001.css" /></head><body><script type="module">Bonito.init_session("b7cff708-ec32-4d65-8958-0e495c48b3e2", Bonito.fetch_binary('../../plot-assets/bonito/bin/8185886c08b32dcb49ad0ede9d073729ab904d69-6104062340952443888.bin'), "root", false);
+</script><div data-jscall-id="root" id="b7cff708-ec32-4d65-8958-0e495c48b3e2"><div data-jscall-id="3"><div data-jscall-id="4" id="point-controls" class=" bs-7f9adc6e54b62872" style=""><label data-jscall-id="5">Recorded point <input data-jscall-id="1" step="1" type="number" id="point-index" min="1" max="13" aria-label="Recorded point index" value="1" style="width:7rem" /> of 13</label><output data-jscall-id="2" aria-live="polite" id="point-readout">Point 1: 1.0.0 → 1.1.0 · change: 108.16326530612245&#37; · diagnostic</output></div><div data-jscall-id="6" id="offline-viewport" class=" bs-d9943c4e830b0ad8" role="img" aria-label="Oxygen · html_benchmark · julia.alloc.bytes · Collector: unspecified · Tags: " style=""><div data-jscall-id="7" id="offline-figure" class=" bs-67e48ba87599873a" style=""><div data-jscall-id="8" style="width: 100%; height: 100%; position: relative;"><canvas data-jscall-id="9" height="620px" data-lm-suppress-shortcuts="true" width="1100px" data-jp-suppress-context-menu tabindex="0" style="display: block"></canvas><div data-jscall-id="10" class="wglmakie-spinner"></div></div></div></div><span><div data-jscall-id="11" class="popup"></div></span></div></div><script>// Viewport controls for the actual exported WGLMakie figure.
 (() => {
   const model = {"data":[{"absolute_delta":848.0,"baseline_median":784.0,"baseline_samples":30,"baseline_value":784.0,"baseline_version":"1.0.0","candidate_median":1632.0,"candidate_samples":30,"candidate_value":1632.0,"candidate_version":"1.1.0","comparison_key":"oxygen/http/html/v1::julia.alloc.bytes/benchmarktools-v1/fresh-state-evals1-v1","feature":"html_benchmark","measurement_definition":"julia.alloc.bytes/benchmarktools-v1/fresh-state-evals1-v1","metric":"julia.alloc.bytes","package":"Oxygen","reason":"no CI policy configured for this metric","relation":"adjacent-release","relative_delta":1.0816326530612246,"relative_limit":null,"sample_statistic":"median","sample_statistic_definition":"exact/v1","series_id":"ac8f3f0c6c34dbc7","status":"diagnostic","unit":"By","workload":"html_http"},{"absolute_delta":64.0,"baseline_median":1632.0,"baseline_samples":30,"baseline_value":1632.0,"baseline_version":"1.1.0","candidate_median":1696.0,"candidate_samples":30,"candidate_value":1696.0,"candidate_version":"1.2.0","comparison_key":"oxygen/http/html/v1::julia.alloc.bytes/benchmarktools-v1/fresh-state-evals1-v1","feature":"html_benchmark","measurement_definition":"julia.alloc.bytes/benchmarktools-v1/fresh-state-evals1-v1","metric":"julia.alloc.bytes","package":"Oxygen","reason":"no CI policy configured for this metric","relation":"adjacent-release","relative_delta":0.0392156862745098,"relative_limit":null,"sample_statistic":"median","sample_statistic_definition":"exact/v1","series_id":"ac8f3f0c6c34dbc7","status":"diagnostic","unit":"By","workload":"html_http"},{"absolute_delta":0.0,"baseline_median":1696.0,"baseline_samples":30,"baseline_value":1696.0,"baseline_version":"1.2.0","candidate_median":1696.0,"candidate_samples":30,"candidate_value":1696.0,"candidate_version":"1.3.0","comparison_key":"oxygen/http/html/v1::julia.alloc.bytes/benchmarktools-v1/fresh-state-evals1-v1","feature":"html_benchmark","measurement_definition":"julia.alloc.bytes/benchmarktools-v1/fresh-state-evals1-v1","metric":"julia.alloc.bytes","package":"Oxygen","reason":"no CI policy configured for this metric","relation":"adjacent-release","relative_delta":0.0,"relative_limit":null,"sample_statistic":"median","sample_statistic_definition":"exact/v1","series_id":"ac8f3f0c6c34dbc7","status":"diagnostic","unit":"By","workload":"html_http"},{"absolute_delta":32.0,"baseline_median":1696.0,"baseline_samples":30,"baseline_value":1696.0,"baseline_version":"1.3.0","candidate_median":1728.0,"candidate_samples":30,"candidate_value":1728.0,"candidate_version":"1.4.0","comparison_key":"oxygen/http/html/v1::julia.alloc.bytes/benchmarktools-v1/fresh-state-evals1-v1","feature":"html_benchmark","measurement_definition":"julia.alloc.bytes/benchmarktools-v1/fresh-state-evals1-v1","metric":"julia.alloc.bytes","package":"Oxygen","reason":"no CI policy configured for this metric","relation":"adjacent-release","relative_delta":0.018867924528301886,"relative_limit":null,"sample_statistic":"median","sample_statistic_definition":"exact/v1","series_id":"ac8f3f0c6c34dbc7","status":"diagnostic","unit":"By","workload":"html_http"},{"absolute_delta":144.0,"baseline_median":1728.0,"baseline_samples":30,"baseline_value":1728.0,"baseline_version":"1.4.0","candidate_median":1872.0,"candidate_samples":30,"candidate_value":1872.0,"candidate_version":"1.5.0","comparison_key":"oxygen/http/html/v1::julia.alloc.bytes/benchmarktools-v1/fresh-state-evals1-v1","feature":"html_benchmark","measurement_definition":"julia.alloc.bytes/benchmarktools-v1/fresh-state-evals1-v1","metric":"julia.alloc.bytes","package":"Oxygen","reason":"no CI policy configured for this metric","relation":"adjacent-release","relative_delta":0.08333333333333333,"relative_limit":null,"sample_statistic":"median","sample_statistic_definition":"exact/v1","series_id":"ac8f3f0c6c34dbc7","status":"diagnostic","unit":"By","workload":"html_http"},{"absolute_delta":0.0,"baseline_median":1872.0,"baseline_samples":30,"baseline_value":1872.0,"baseline_version":"1.5.0","candidate_median":1872.0,"candidate_samples":30,"candidate_value":1872.0,"candidate_version":"1.6.0","comparison_key":"oxygen/http/html/v1::julia.alloc.bytes/benchmarktools-v1/fresh-state-evals1-v1","feature":"html_benchmark","measurement_definition":"julia.alloc.bytes/benchmarktools-v1/fresh-state-evals1-v1","metric":"julia.alloc.bytes","package":"Oxygen","reason":"no CI policy configured for this metric","relation":"adjacent-release","relative_delta":0.0,"relative_limit":null,"sample_statistic":"median","sample_statistic_definition":"exact/v1","series_id":"ac8f3f0c6c34dbc7","status":"diagnostic","unit":"By","workload":"html_http"},{"absolute_delta":0.0,"baseline_median":1872.0,"baseline_samples":30,"baseline_value":1872.0,"baseline_version":"1.6.0","candidate_median":1872.0,"candidate_samples":30,"candidate_value":1872.0,"candidate_version":"1.7.0","comparison_key":"oxygen/http/html/v1::julia.alloc.bytes/benchmarktools-v1/fresh-state-evals1-v1","feature":"html_benchmark","measurement_definition":"julia.alloc.bytes/benchmarktools-v1/fresh-state-evals1-v1","metric":"julia.alloc.bytes","package":"Oxygen","reason":"no CI policy configured for this metric","relation":"adjacent-release","relative_delta":0.0,"relative_limit":null,"sample_statistic":"median","sample_statistic_definition":"exact/v1","series_id":"ac8f3f0c6c34dbc7","status":"diagnostic","unit":"By","workload":"html_http"},{"absolute_delta":32.0,"baseline_median":1872.0,"baseline_samples":30,"baseline_value":1872.0,"baseline_version":"1.7.0","candidate_median":1904.0,"candidate_samples":30,"candidate_value":1904.0,"candidate_version":"1.8.0","comparison_key":"oxygen/http/html/v1::julia.alloc.bytes/benchmarktools-v1/fresh-state-evals1-v1","feature":"html_benchmark","measurement_definition":"julia.alloc.bytes/benchmarktools-v1/fresh-state-evals1-v1","metric":"julia.alloc.bytes","package":"Oxygen","reason":"no CI policy configured for this metric","relation":"adjacent-release","relative_delta":0.017094017094017096,"relative_limit":null,"sample_statistic":"median","sample_statistic_definition":"exact/v1","series_id":"ac8f3f0c6c34dbc7","status":"diagnostic","unit":"By","workload":"html_http"},{"absolute_delta":448.0,"baseline_median":1904.0,"baseline_samples":30,"baseline_value":1904.0,"baseline_version":"1.8.0","candidate_median":2352.0,"candidate_samples":30,"candidate_value":2352.0,"candidate_version":"1.9.0","comparison_key":"oxygen/http/html/v1::julia.alloc.bytes/benchmarktools-v1/fresh-state-evals1-v1","feature":"html_benchmark","measurement_definition":"julia.alloc.bytes/benchmarktools-v1/fresh-state-evals1-v1","metric":"julia.alloc.bytes","package":"Oxygen","reason":"no CI policy configured for this metric","relation":"adjacent-release","relative_delta":0.23529411764705882,"relative_limit":null,"sample_statistic":"median","sample_statistic_definition":"exact/v1","series_id":"ac8f3f0c6c34dbc7","status":"diagnostic","unit":"By","workload":"html_http"},{"absolute_delta":0.0,"baseline_median":2352.0,"baseline_samples":30,"baseline_value":2352.0,"baseline_version":"1.9.0","candidate_median":2352.0,"candidate_samples":30,"candidate_value":2352.0,"candidate_version":"1.10.0","comparison_key":"oxygen/http/html/v1::julia.alloc.bytes/benchmarktools-v1/fresh-state-evals1-v1","feature":"html_benchmark","measurement_definition":"julia.alloc.bytes/benchmarktools-v1/fresh-state-evals1-v1","metric":"julia.alloc.bytes","package":"Oxygen","reason":"no CI policy configured for this metric","relation":"adjacent-release","relative_delta":0.0,"relative_limit":null,"sample_statistic":"median","sample_statistic_definition":"exact/v1","series_id":"ac8f3f0c6c34dbc7","status":"diagnostic","unit":"By","workload":"html_http"},{"absolute_delta":0.0,"baseline_median":2352.0,"baseline_samples":30,"baseline_value":2352.0,"baseline_version":"1.10.0","candidate_median":2352.0,"candidate_samples":30,"candidate_value":2352.0,"candidate_version":"1.10.1","comparison_key":"oxygen/http/html/v1::julia.alloc.bytes/benchmarktools-v1/fresh-state-evals1-v1","feature":"html_benchmark","measurement_definition":"julia.alloc.bytes/benchmarktools-v1/fresh-state-evals1-v1","metric":"julia.alloc.bytes","package":"Oxygen","reason":"no CI policy configured for this metric","relation":"adjacent-release","relative_delta":0.0,"relative_limit":null,"sample_statistic":"median","sample_statistic_definition":"exact/v1","series_id":"ac8f3f0c6c34dbc7","status":"diagnostic","unit":"By","workload":"html_http"},{"absolute_delta":0.0,"baseline_median":2352.0,"baseline_samples":30,"baseline_value":2352.0,"baseline_version":"1.10.1","candidate_median":2352.0,"candidate_samples":30,"candidate_value":2352.0,"candidate_version":"1.10.2","comparison_key":"oxygen/http/html/v1::julia.alloc.bytes/benchmarktools-v1/fresh-state-evals1-v1","feature":"html_benchmark","measurement_definition":"julia.alloc.bytes/benchmarktools-v1/fresh-state-evals1-v1","metric":"julia.alloc.bytes","package":"Oxygen","reason":"no CI policy configured for this metric","relation":"adjacent-release","relative_delta":0.0,"relative_limit":null,"sample_statistic":"median","sample_statistic_definition":"exact/v1","series_id":"ac8f3f0c6c34dbc7","status":"diagnostic","unit":"By","workload":"html_http"},{"absolute_delta":64.0,"baseline_median":2352.0,"baseline_samples":30,"baseline_value":2352.0,"baseline_version":"1.10.2","candidate_median":2416.0,"candidate_samples":30,"candidate_value":2416.0,"candidate_version":"1.11.0","comparison_key":"oxygen/http/html/v1::julia.alloc.bytes/benchmarktools-v1/fresh-state-evals1-v1","feature":"html_benchmark","measurement_definition":"julia.alloc.bytes/benchmarktools-v1/fresh-state-evals1-v1","metric":"julia.alloc.bytes","package":"Oxygen","reason":"no CI policy configured for this metric","relation":"adjacent-release","relative_delta":0.027210884353741496,"relative_limit":null,"sample_statistic":"median","sample_statistic_definition":"exact/v1","series_id":"ac8f3f0c6c34dbc7","status":"diagnostic","unit":"By","workload":"html_http"}],"description":"Regression deltas","encoding":{"color":"status","x":"candidate_version","y":"relative_delta"},"id":"version-delta-00826bcb6e9bd39a","kind":"version_delta","options":{"feature":"html_benchmark","metric":"julia.alloc.bytes","package":"Oxygen","series_id":"ac8f3f0c6c34dbc7","unit":"By"},"schema_version":"perfchecker-plot/1","title":"Oxygen · html_benchmark · julia.alloc.bytes"};
   const width = 1100, height = 620;

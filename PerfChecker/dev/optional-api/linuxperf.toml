@@ -1,9 +1,9 @@
 channel = "source"
-core_version = "1.1.1"
+core_version = "1.1.2"
 documented_modules = ["PerfCheckerLinuxPerf"]
 documenter = "1.19.0"
-julia = "1.13.1"
-manifest_sha256 = "61c38cdd231bd94f19f370278d19188ac56db1fd00b159315f89b4fc0b41b7da"
+julia = "1.13.4"
+manifest_sha256 = "385ff68ee5640e4a4519a3582281c1fc6c0aaceaf747bb04cab38ba45605f9d2"
 owner = "PerfCheckerLinuxPerf"
 owner_uuid = "a4fefc68-8c0a-49a5-9567-b52f4d4f54cb"
 owner_version = "1.0.2"
@@ -11,8 +11,8 @@ pretty_tables = "2.4.0"
 project_sha256 = "b45f35e5789c6613b4e23890b6572d0bf19b168d7f099d144c488683b8009d75"
 renderer = "0.3.5"
 schema = "perfchecker-optional-doc-export/1"
-source_revision = "092caf40ff7fbc224423e79e0481e01b26c9e7e8"
-source_tree = "c2bcd242b44b6a1898a9989e925347d0485665c9"
+source_revision = "93d7ceff7e1e02be5f31f8865882072a7a84cfd3"
+source_tree = "e1c335e1efbe24babca2024941b3271d0e708c57"
 
 [[bindings]]
 binding = "PerfCheckerLinuxPerf.CounterRecord"
@@ -131,7 +131,7 @@ path = "website/optional-api/linuxperf/Project.toml"
 sha256 = "8bb30b24b981b9d107c0670163a604d518c8226c4b35d45d978238e093efe044"
 [[inputs]]
 path = "website/compat.jl"
-sha256 = "e5436bc05eb954117786fb7abdfb826ddfeba4c37fcfd68a6038ab2acdcbd0b8"
+sha256 = "6d6f2166b013548459979b854df1116c7f73a6bf1072764bf68e329df5e17e2a"
 [[inputs]]
 path = "website/package.json"
 sha256 = "2eee8d65709eb6296d36322b8645047bde3fe50032446cf0c35cabcedf9acfa5"
@@ -238,10 +238,10 @@ source_sha256 = "0f3639a8f72363258c89902b1ce958a1316c6b9a2277050b8378d3a481598e6
 
 [[outputs]]
 path = ".documenter/linuxperf/public-api.md"
-sha256 = "7f716e4cebaafc943063fb4738fd973cb1a9969cff437a75d8c0cf730a4c95d6"
+sha256 = "71f7cb908e3687b00657bcb3400ac3050a05fe5a232977d9d5e2cd036aae8a3f"
 [[outputs]]
 path = ".documenter/linuxperf/full-api.md"
-sha256 = "233379d5c0908a571c6b3a76730440060985286e35abf5831f1a7b94ade16240"
+sha256 = "68119a32b5edc52a8384d32ac9d1c5eda27aa1a43734454bba8222b4a5b6b1c7"
 [[outputs]]
 path = ".documenter/public/objects.inv"
-sha256 = "6ef5b24d07e03d0fe8386a85512ba37f8342729702708bfa1bdb738987c079e0"
+sha256 = "c27343fc4c9faa6316983b4fde42036fdfbc5cc9cc0579204671b8daf08a7401"
